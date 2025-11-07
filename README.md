@@ -251,6 +251,3 @@ The most challenging part was handling the tax inheritance logic where subcatego
 5. **Testing**: Write unit tests and integration tests using Jest or Mocha
 6. **Pagination**: Implement pagination for GET all endpoints to handle large datasets efficiently
 
-## License
-
-ISC
